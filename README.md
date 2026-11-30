@@ -2,12 +2,12 @@
 
 Individuellt projekt – Cleopas Farhat
 
-En bank har tusentals kreditkortskunder som använder kortet på olika sätt. Med K-means delar vi in ca 9 000 kunder i grupper utifrån hur de handlar, tar ut kontanter och betalar av sin skuld, så att banken kan ge rätt erbjudande till rätt kund.
+En bank har tusentals kreditkortskunder som använder kortet på olika sätt. Med K-means delar jag in ca 9 000 kunder i grupper utifrån hur de handlar, tar ut kontanter och betalar av sin skuld, så att banken kan ge rätt erbjudande till rätt kund.
 
 **Resultat i korthet:** Fyra segment.
 
 | Segment | Andel | Kännetecken |
-
+|---|---|---|
 | Aktiva kreditanvändare | 28 % | Handlar mycket, hög skuld, betalar sällan av allt |
 | Kontantuttagare | 28 % | Tar ut kontanter på kredit, hög skuld – högst risk |
 | Sällananvändare | 29 % | Låg aktivitet och låg skuld |
@@ -16,7 +16,7 @@ En bank har tusentals kreditkortskunder som använder kortet på olika sätt. Me
 ## Innehåll
 
 | Fil | Beskrivning |
-
+|---|---|
 | `kundsegmentering.ipynb` | Hela analysen: EDA, statistiska tester, städning, K-means, tolkning och slutsats |
 | `CC GENERAL.csv` | Datasetet |
 | `requirements.txt` | Python-paket som behövs |
